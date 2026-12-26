@@ -1,0 +1,4 @@
+Age,Employment Type,GraduateOrNot,AnnualIncome,FamilyMembers,ChronicDiseases,FrequentFlyer,EverTravelledAbroad
+31,Government Sector,Yes,400000,6,1,No,No
+28,Private Sector/Self Employed,Yes,1550000,4,0,Yes,Yes
+30,Private Sector/Self Employed,No,950000,5,0,Yes,No
